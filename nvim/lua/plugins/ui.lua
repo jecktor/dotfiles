@@ -5,7 +5,10 @@ return {
       table.insert(opts.routes, {
         filter = {
           event = "notify",
-          find = "No information available",
+          any = {
+            { find = "No information available" },
+            { find = "Request textDocument/inlayHint failed" },
+          },
         },
         opts = { skip = true },
       })
