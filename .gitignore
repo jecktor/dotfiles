@@ -11,3 +11,6 @@
 
 qtile/__pycache__/
 qtile/modules/__pycache__/
+
+# Installed by TPM, not tracked
+tmux/plugins/
